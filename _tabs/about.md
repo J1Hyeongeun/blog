@@ -19,6 +19,7 @@ order: 4
 
 ## CTF && Awards
 
+- `2026.12` 2026 Hacksium Finals 5th (Team. 등차수열)
 - `2026.12` 2026 ACDC General Finals 2nd (Team. Karma)
 - `2026.11` 2026 TS Security Vulnerability Discovery Competition Top Excellence Award (Team. 건냥이들)
 - `2026.11` 2026 Chungnam IT Hackathon **Grand Prize** (Team. 졸업유예지현근)
