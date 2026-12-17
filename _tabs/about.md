@@ -21,10 +21,9 @@ order: 4
 
 - `2026.12` 2026 Hacksium Finals 5th (Team. 등차수열)
 - `2026.12` 2026 ACDC General Finals 2nd (Team. Karma)
+- `2026.11` WHITEHAT 2026 Finals 4th (Team. 따따)
 - `2026.11` 2026 TS Security Vulnerability Discovery Competition Top Excellence Award (Team. 건냥이들)
 - `2026.11` 2026 Chungnam IT Hackathon **Grand Prize** (Team. 졸업유예지현근)
-- `2026.11` WHITEHAT 2026 Quals 5th (Team. 따따)
-- `2026.10` 2026 ACDC General Quals 17th (Team. Karma)
 - `2026.10` HITCON CTF 2026 **1st** (Team. KORdex)
 - `2026.10` SAS CTF 2026 Final 4th (Team. dda_com)
 - `2026.09` CCE 2026 General Finalist (Team. 살려주CCE요)
